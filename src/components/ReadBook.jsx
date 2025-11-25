@@ -3,7 +3,9 @@ import useFetch from "../useFetch";
 import { useEffect } from "react";
 
 const ReadBook = () => {
-  const { data, loading, error } = useFetch("http://localhost:3000/books");
+  const { data, loading, error } = useFetch(
+    "https://books-backend-3rsd4w09k-kaushal-kishores-projects-52ddfca8.vercel.app/books"
+  );
   const [message, setMessage] = useState("");
   const [books, setBooks] = useState([]);
 
@@ -15,9 +17,12 @@ const ReadBook = () => {
 
   const handleDelete = async (bookId) => {
     try {
-      const response = await fetch(`http://localhost:3000/books/${bookId}`, {
-        method: "DELETE",
-      });
+      const response = await fetch(
+        `https://books-backend-3rsd4w09k-kaushal-kishores-projects-52ddfca8.vercel.app/books/${bookId}`,
+        {
+          method: "DELETE",
+        }
+      );
       if (!response.ok) {
         throw "Failed to delete book.";
       }
