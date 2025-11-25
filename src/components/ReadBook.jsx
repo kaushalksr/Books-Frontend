@@ -4,7 +4,7 @@ import { useEffect } from "react";
 
 const ReadBook = () => {
   const { data, loading, error } = useFetch(
-    "https://books-backend-3rsd4w09k-kaushal-kishores-projects-52ddfca8.vercel.app/books"
+    "https://books-backend-beta.vercel.app/books"
   );
   const [message, setMessage] = useState("");
   const [books, setBooks] = useState([]);
@@ -18,7 +18,7 @@ const ReadBook = () => {
   const handleDelete = async (bookId) => {
     try {
       const response = await fetch(
-        `https://books-backend-3rsd4w09k-kaushal-kishores-projects-52ddfca8.vercel.app/books/${bookId}`,
+        `https://books-backend-beta.vercel.app/books/${bookId}`,
         {
           method: "DELETE",
         }

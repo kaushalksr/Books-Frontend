@@ -27,7 +27,7 @@ const CreateBook = () => {
     event.preventDefault();
     try {
       const response = await fetch(
-        "https://books-backend-3rsd4w09k-kaushal-kishores-projects-52ddfca8.vercel.app/books",
+        "https://books-backend-beta.vercel.app/books",
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },
